@@ -86,15 +86,6 @@ To guarantee strict compliance across Python data engineering, SQLite database q
 
 ---
 
-## 👤 Author & Contact
-* **Author:** Somnath Banerjee
-* **Role:** Aspiring Agri-Business Analyst & Geospatial BI Specialist
-* **LinkedIn:** linkedin.com/in/somnath-banerjee-621720239
-* **GitHub:** https://github.com/banerjeesomnath1154-dotcom
-* **Gmail:** banerjeesomnath1154@gmail.com
-
----
-
 # Branch 1 (`feature/pdf-fpo-extraction`): Multi-Region FPO Directory & Privacy-Safe Pipeline
 
 This branch isolates the **Multi-Region FPO & Cooperative Directory** ingestion, cleaning, and privacy-sanitization pipeline from the `main` lead-scoring baseline and `feature/financial-datastack`.
@@ -134,3 +125,13 @@ pip install pandas numpy
 python src/build_fpo_contact_directory_v2.py
 ```
 3. Run public analytical queries against `fpo_directory_sanitized.csv` using SQLite or `sql/01_fpo_public_queries.sql`.
+---
+
+## 👤 Author & Contact
+* **Author:** Somnath Banerjee
+* **Role:** Aspiring Agri-Business Analyst & Geospatial BI Specialist
+* **LinkedIn:** linkedin.com/in/somnath-banerjee-621720239
+* **GitHub:** https://github.com/banerjeesomnath1154-dotcom
+* **Gmail:** banerjeesomnath1154@gmail.com
+
+---
