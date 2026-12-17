@@ -1,0 +1,169 @@
+fpo_id,regional_zone,flag_code,severity,reason
+FPO-IND-2026-0015,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0018,SOUTH_ISLANDS,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0019,SOUTH_ISLANDS,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0023,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0024,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0026,WEST_CENTRAL,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0027,WEST_CENTRAL,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0029,SOUTH_ISLANDS,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0030,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0054,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0056,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0057,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0059,NORTH_HIMALAYAN,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0074,WEST_CENTRAL,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0077,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0078,SOUTH_ISLANDS,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0086,NORTH_HIMALAYAN,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0090,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0107,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0109,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0114,WEST_CENTRAL,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0129,SOUTH_ISLANDS,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0154,NORTH_HIMALAYAN,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0155,EAST_NE,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0158,WEST_CENTRAL,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0159,EAST_NE,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0163,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0164,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0168,NORTH_HIMALAYAN,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0185,EAST_NE,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0189,NORTH_HIMALAYAN,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0204,EAST_NE,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0209,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0220,NORTH_HIMALAYAN,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0224,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0243,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0249,EAST_NE,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0256,NORTH_HIMALAYAN,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0260,NORTH_HIMALAYAN,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0264,EAST_NE,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0265,NORTH_HIMALAYAN,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0277,EAST_NE,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0288,EAST_NE,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0295,WEST_CENTRAL,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0314,NORTH_HIMALAYAN,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0315,NORTH_HIMALAYAN,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0323,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0326,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0329,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0331,EAST_NE,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0332,EAST_NE,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0333,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0335,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0340,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0353,EAST_NE,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0358,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0360,NORTH_HIMALAYAN,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0365,NORTH_HIMALAYAN,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0366,NORTH_HIMALAYAN,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0371,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0378,EAST_NE,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0382,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0384,EAST_NE,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0385,EAST_NE,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0388,NORTH_HIMALAYAN,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0390,EAST_NE,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0399,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0408,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0440,NORTH_HIMALAYAN,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0445,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0456,NORTH_HIMALAYAN,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0471,EAST_NE,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0484,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0488,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0500,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0508,NORTH_HIMALAYAN,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0510,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0523,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0527,NORTH_HIMALAYAN,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0531,EAST_NE,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0540,WEST_CENTRAL,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0543,NORTH_HIMALAYAN,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0546,SOUTH_ISLANDS,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0557,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0567,WEST_CENTRAL,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0572,NORTH_HIMALAYAN,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0587,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0600,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0613,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0617,EAST_NE,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0624,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0634,EAST_NE,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0637,EAST_NE,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0668,SOUTH_ISLANDS,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0673,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0678,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0681,SOUTH_ISLANDS,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0689,NORTH_HIMALAYAN,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0694,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0698,WEST_CENTRAL,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0702,SOUTH_ISLANDS,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0703,EAST_NE,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0706,EAST_NE,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0711,NORTH_HIMALAYAN,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0716,SOUTH_ISLANDS,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0719,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0723,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0729,EAST_NE,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0734,SOUTH_ISLANDS,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0736,NORTH_HIMALAYAN,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0750,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0752,EAST_NE,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0758,NORTH_HIMALAYAN,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0778,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0782,NORTH_HIMALAYAN,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0788,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0796,NORTH_HIMALAYAN,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0799,EAST_NE,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0802,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0803,EAST_NE,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0834,SOUTH_ISLANDS,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0846,EAST_NE,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0859,WEST_CENTRAL,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0863,WEST_CENTRAL,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0866,EAST_NE,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0887,EAST_NE,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0902,SOUTH_ISLANDS,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0910,WEST_CENTRAL,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0916,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0920,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0928,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0936,EAST_NE,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0948,SOUTH_ISLANDS,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0950,EAST_NE,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0953,EAST_NE,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-0963,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0971,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-0980,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-1015,EAST_NE,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-1018,NORTH_HIMALAYAN,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-1031,NORTH_HIMALAYAN,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-1034,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-1040,NORTH_HIMALAYAN,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-1051,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-1075,EAST_NE,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-1091,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-1093,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-1099,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-1103,SOUTH_ISLANDS,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-1110,NORTH_HIMALAYAN,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-1126,SOUTH_ISLANDS,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-1127,SOUTH_ISLANDS,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-1134,NORTH_HIMALAYAN,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-1148,WEST_CENTRAL,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-1157,WEST_CENTRAL,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-1161,SOUTH_ISLANDS,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-1167,EAST_NE,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-1179,NORTH_HIMALAYAN,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-1203,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-1207,EAST_NE,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-1209,EAST_NE,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-1212,SOUTH_ISLANDS,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-1214,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-1226,WEST_CENTRAL,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
+FPO-IND-2026-1233,EAST_NE,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-1234,EAST_NE,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-1237,EAST_NE,FLAG_INPUT_SAVINGS_OUTLIER,MEDIUM,Outlier input savings (>₹10L) relative to member scale. Audit vendor invoices.
+FPO-IND-2026-1238,SOUTH_ISLANDS,FLAG_HIGH_TURNOVER_LOW_MEMBERS,HIGH,High turnover (>₹1.5 Cr) with under 200 members. Verify aggregated trade receipts.
