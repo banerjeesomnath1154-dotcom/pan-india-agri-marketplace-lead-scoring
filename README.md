@@ -37,10 +37,11 @@ python src/build_fpo_contact_directory_v2.py
 ```
 3. Run public analytical queries against `fpo_directory_sanitized.csv` using SQLite or `sql/01_fpo_public_queries.sql`.
 
+---
+
 ## 👤 Author & Contact
 * **Author:** Somnath Banerjee
-* **Role:** Aspiring Agri-Business Analyst & Geospatial BI Specialist
+* **Role:** Aspiring Agri-Business Analyst & Sustainable Agri-Suppluchain Specialist
 * **LinkedIn:** linkedin.com/in/somnath-banerjee-621720239
 * **GitHub:** https://github.com/banerjeesomnath1154-dotcom
 * **Gmail:** banerjeesomnath1154@gmail.com
----
