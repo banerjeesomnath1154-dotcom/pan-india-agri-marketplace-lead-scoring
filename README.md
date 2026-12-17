@@ -86,6 +86,16 @@ To guarantee strict compliance across Python data engineering, SQLite database q
 
 ---
 
+## 🌿 Repository Branches
+
+| Branch | Focus | Key Deliverable |
+| :--- | :--- | :--- |
+| **`main`** | Core Lead-Scoring Baseline | 1,252-FPO 100-point scoring engine & zero-variance audit |
+| **[`feature/pdf-fpo-extraction`](https://github.com/banerjeesomnath1154-dotcom/pan-india-agri-marketplace-lead-scoring/tree/feature/pdf-fpo-extraction)** | Privacy-Safe Gov PDF Ingestion | Anonymized 4,031-FPO directory (`data/public/fpo_directory_sanitized.csv`) |
+| **[`feature/financial-datastack`](https://github.com/banerjeesomnath1154-dotcom/pan-india-agri-marketplace-lead-scoring/tree/feature/financial-datastack)** | Commercial Margin & Audit Stack | Turnover, bulk input savings, trade commissions & audit flags |
+
+---
+
 ## 👤 Author & Contact
 * **Author:** Somnath Banerjee
 * **Role:** Aspiring Agri-Business Analyst & Geospatial BI Specialist
