@@ -1,0 +1,7 @@
+data/raw/
+data/staging/
+data/processed/
+*.db
+__pycache__/
+!data/public/
+!data/public/*.csv
