@@ -1,3 +1,20 @@
+# Keep raw registries, phone numbers, emails, and leadership names (CEO/Director/Chairman) private
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.pdf
+data/staging/
+data/processed/*.csv
+data/processed/*.db
+
+# Allow only the anonymized public dataset to be tracked on GitHub
+!data/public/
+!data/public/*.csv
+
+# Python & OS clutter
+__pycache__/
+*.pyc
+.DS_Store
+
 data/raw/
 data/staging/
 data/processed/
