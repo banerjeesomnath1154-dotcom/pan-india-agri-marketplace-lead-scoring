@@ -12,7 +12,7 @@ This branch isolates the **commercial economics and operational audit layer** fo
 ---
 ## 👤 Author & Contact
 * **Author:** Somnath Banerjee
-* **Role:** Aspiring Agri-Business Analyst & Sustainable Agri-Suppluchain Specialist
+* **Role:** Aspiring Agri-Business Analyst & Sustainable Agri-Supplychain Specialist
 * **LinkedIn:** linkedin.com/in/somnath-banerjee-621720239
 * **GitHub:** https://github.com/banerjeesomnath1154-dotcom
 * **Gmail:** banerjeesomnath1154@gmail.com
